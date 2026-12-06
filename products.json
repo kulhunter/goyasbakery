@@ -1,0 +1,223 @@
+{
+ "settings": {
+  "brand": "Goya's Bakery",
+  "whatsapp": "56900000000",
+  "heroImage": ""
+ },
+ "products": [
+  {
+   "id": "selva-negra",
+   "name": "Selva Negra",
+   "desc": "Bizcocho de chocolate húmedo, cerezas, crema chantilly y virutas de chocolate.",
+   "layers": [
+    "#3B1E17",
+    "#FFF7F2",
+    "#B3173F",
+    "#FFF7F2",
+    "#3B1E17"
+   ],
+   "top": "#FFFFFF",
+   "drip": false,
+   "deco": "cherries,shave",
+   "tint": "#FFE1E5",
+   "sizes": {
+    "12": 25000,
+    "20": 38000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "tres-leches",
+   "name": "Tres Leches",
+   "desc": "Bizcocho esponjoso bañado en tres leches, con crema chantilly y canela.",
+   "layers": [
+    "#FFF3D6",
+    "#F6DDA0",
+    "#FFF8E8",
+    "#F6DDA0"
+   ],
+   "top": "#FFFFFF",
+   "drip": false,
+   "deco": "cream",
+   "tint": "#FFF1D2",
+   "sizes": {
+    "12": 22000,
+    "20": 34000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "mil-hojas",
+   "name": "Mil Hojas Manjar",
+   "desc": "Láminas crujientes de masa hojaldrada con manjar casero y nueces.",
+   "layers": [
+    "#F2D6A0",
+    "#C98A3E",
+    "#F2D6A0",
+    "#C98A3E",
+    "#F2D6A0",
+    "#C98A3E"
+   ],
+   "top": "#F7E7C6",
+   "drip": false,
+   "deco": "dust",
+   "tint": "#FBEBD0",
+   "sizes": {
+    "12": 24000,
+    "20": 36000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "torta-negra-ron",
+   "name": "Torta Negra de Ron",
+   "desc": "Bizcocho navideño de frutas maceradas en ron, denso, húmedo y aromático.",
+   "layers": [
+    "#2E1A14",
+    "#4A2A22",
+    "#2E1A14",
+    "#4A2A22"
+   ],
+   "top": "#FFFFFF",
+   "drip": true,
+   "deco": "fruit",
+   "tint": "#EBDAD2",
+   "sizes": {
+    "12": 30000,
+    "20": 45000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "quesillo",
+   "name": "Quesillo",
+   "desc": "El clásico flan venezolano de leche condensada con caramelo brillante.",
+   "layers": [
+    "#F6DE9C",
+    "#F3D27A",
+    "#F6DE9C"
+   ],
+   "top": "#8A4B1F",
+   "drip": true,
+   "deco": "caramel",
+   "tint": "#FFEBC2",
+   "sizes": {
+    "12": 18000,
+    "20": 28000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "lucuma",
+   "name": "Torta de Lúcuma",
+   "desc": "Bizcocho suave con mousse de lúcuma y cobertura dorada con nueces.",
+   "layers": [
+    "#F7CB45",
+    "#FFF0BD",
+    "#F7CB45",
+    "#FFF0BD"
+   ],
+   "top": "#F2B632",
+   "drip": true,
+   "deco": "nuts",
+   "tint": "#FFF0BF",
+   "sizes": {
+    "12": 26000,
+    "20": 39000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "chocolate-humeda",
+   "name": "Chocolate Húmeda",
+   "desc": "Bizcocho intenso de cacao con ganache de chocolate semiamargo.",
+   "layers": [
+    "#3A1E16",
+    "#6B3B2A",
+    "#3A1E16",
+    "#6B3B2A"
+   ],
+   "top": "#2C140E",
+   "drip": true,
+   "deco": "shave",
+   "tint": "#F2DDD3",
+   "sizes": {
+    "12": 21000,
+    "20": 33000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "panqueque-naranja",
+   "name": "Panqueque Naranja",
+   "desc": "Capas finas de panqueque con manjar y glaseado de naranja.",
+   "layers": [
+    "#F0A33E",
+    "#E6C189",
+    "#F0A33E",
+    "#E6C189",
+    "#F0A33E",
+    "#E6C189"
+   ],
+   "top": "#F59B2E",
+   "drip": true,
+   "deco": "orange",
+   "tint": "#FFE3C8",
+   "sizes": {
+    "12": 23000,
+    "20": 35000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "zanahoria",
+   "name": "Torta de Zanahoria",
+   "desc": "Bizcocho especiado con nueces y frosting de queso crema.",
+   "layers": [
+    "#D9822B",
+    "#FFF3E0",
+    "#D9822B",
+    "#FFF3E0"
+   ],
+   "top": "#FFF8EC",
+   "drip": false,
+   "deco": "carrot,nuts",
+   "tint": "#FFE8D0",
+   "sizes": {
+    "12": 22000,
+    "20": 34000
+   },
+   "image": "",
+   "media": ""
+  },
+  {
+   "id": "pina-crema",
+   "name": "Piña Crema",
+   "desc": "Bizcocho vainilla, crema pastelera y trozos de piña.",
+   "layers": [
+    "#FFF4CC",
+    "#F5D84A",
+    "#FFFFFF",
+    "#F5D84A"
+   ],
+   "top": "#FFFDF2",
+   "drip": false,
+   "deco": "pineapple",
+   "tint": "#FFF6CF",
+   "sizes": {
+    "12": 22000,
+    "20": 34000
+   },
+   "image": "",
+   "media": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+Pon aqui tus fotos: selva-negra.jpg, tres-leches.jpg, etc. (nombre igual al id en products.json)
