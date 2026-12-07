@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" id="goya-torta-cenital">
+  <!-- Fondo superficie piedra/concreto editable -->
+  <rect id="fondo-piedra" width="400" height="400" fill="#F2EDE4"/>
+  <!-- Tabla de madera cenital editable -->
+  <g id="tabla-madera">
+    <circle cx="200" cy="204" r="168" fill="#000000" opacity="0.12"/>
+    <circle cx="200" cy="200" r="166" fill="#6F472B"/>
+    <circle cx="200" cy="200" r="158" fill="none" stroke="#53321C" stroke-width="3"/>
+    <circle cx="200" cy="200" r="148" fill="none" stroke="#8C5D3B" stroke-width="1.5" opacity="0.5"/>
+  </g>
+  <!-- Base de la torta (Cobertura) -->
+  <g id="torta-cobertura">
+    <circle cx="200" cy="204" r="122" fill="#000000" opacity="0.15"/>
+    <circle id="cobertura-color" cx="200" cy="200" r="120" fill="#FCE4E6"/>
+    <circle cx="200" cy="200" r="112" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.6"/>
+  </g>
+  <!-- Rosetones de merengue / crema -->
+  <g id="rosetones-crema" fill="#F6B8C0" stroke="#E598A3" stroke-width="1.5">
+    <circle cx="200" cy="105" r="18"/>
+    <circle cx="248" cy="118" r="18"/>
+    <circle cx="282" cy="152" r="18"/>
+    <circle cx="295" cy="200" r="18"/>
+    <circle cx="282" cy="248" r="18"/>
+    <circle cx="248" cy="282" r="18"/>
+    <circle cx="200" cy="295" r="18"/>
+    <circle cx="152" cy="282" r="18"/>
+    <circle cx="118" cy="248" r="18"/>
+    <circle cx="105" cy="200" r="18"/>
+    <circle cx="118" cy="152" r="18"/>
+    <circle cx="152" cy="118" r="18"/>
+  </g>
+  <!-- Decoración central (frutos / detalles) -->
+  <g id="decoracion-central">
+    <circle cx="200" cy="200" r="46" fill="#FFF7F8" opacity="0.7"/>
+    <circle cx="186" cy="192" r="10" fill="#B3173F"/>
+    <circle cx="212" cy="188" r="10" fill="#B3173F"/>
+    <circle cx="200" cy="214" r="10" fill="#B3173F"/>
+    <path d="M196 176 Q204 166 212 174 Q202 182 196 176Z" fill="#4A7C59"/>
+  </g>
+</svg>

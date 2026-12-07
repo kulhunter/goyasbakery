@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" id="goya-suspiros-cenital">
+  <!-- Fondo piedra -->
+  <rect id="fondo" width="400" height="400" fill="#E9E6E1"/>
+  <!-- Tabla madera -->
+  <g id="tabla">
+    <circle cx="200" cy="204" r="154" fill="#000" opacity="0.14"/>
+    <circle cx="200" cy="200" r="150" fill="#684126"/>
+    <circle cx="200" cy="200" r="140" fill="none" stroke="#4D2D18" stroke-width="3"/>
+  </g>
+  <!-- Suspiros rosados (6 unidades) -->
+  <g id="suspiros" fill="#F4A4B8" stroke="#D97A92" stroke-width="1.5">
+    <g transform="translate(135,155)"><circle r="26"/><circle r="14" fill="#F9C6D3" stroke="none"/><circle r="4" fill="#D97A92" stroke="none"/></g>
+    <g transform="translate(200,155)"><circle r="26"/><circle r="14" fill="#F9C6D3" stroke="none"/><circle r="4" fill="#D97A92" stroke="none"/></g>
+    <g transform="translate(265,155)"><circle r="26"/><circle r="14" fill="#F9C6D3" stroke="none"/><circle r="4" fill="#D97A92" stroke="none"/></g>
+    <g transform="translate(135,245)"><circle r="26"/><circle r="14" fill="#F9C6D3" stroke="none"/><circle r="4" fill="#D97A92" stroke="none"/></g>
+    <g transform="translate(200,245)"><circle r="26"/><circle r="14" fill="#F9C6D3" stroke="none"/><circle r="4" fill="#D97A92" stroke="none"/></g>
+    <g transform="translate(265,245)"><circle r="26"/><circle r="14" fill="#F9C6D3" stroke="none"/><circle r="4" fill="#D97A92" stroke="none"/></g>
+  </g>
+</svg>

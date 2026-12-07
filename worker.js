@@ -33,14 +33,48 @@ export default {
     try { cat = await (await fetch(env.CATALOG_URL, { cf: { cacheTtl: 60 } })).json(); }
     catch { return json({ error: "Servicio no disponible" }, 503); }
 
+    const CUSTOM_PRICES = {
+      portions: { "10": 22000, "15": 29000, "20": 36000, "30": 49000 },
+      sponge: { vainilla: 0, chocolate: 2000, "red-velvet": 3000, zanahoria: 2500, naranja: 1500 },
+      filling1: { manjar: 0, chantilly: 0, lucuma: 2500, ganache: 2500, frambuesa: 2000, queso: 2500 },
+      filling2: { manjar: 0, chantilly: 0, lucuma: 2000, ganache: 2000, frambuesa: 1500, "nueces-crema": 2500 },
+      frosting: { merengue: 0, buttercream: 2000, "ganache-top": 3000, "semi-naked": 1500 },
+      deco: { suspiros: 2500, frutos: 3500, nueces: 2500, virutas: 2000, oro: 4500 }
+    };
+
     if (!Array.isArray(b.items) || !b.items.length || b.items.length > 20) return json({ error: "Pedido vacío o inválido" }, 400);
     let sub = 0;
     const lines = [];
     for (const it of b.items) {
+      const qty = Math.floor(Number(it.qty));
+      if (!(qty >= 1 && qty <= 10)) return json({ error: "Cantidad inválida" }, 400);
+      if (it.id === "custom" && it.customSpec) {
+        const sp = it.customSpec;
+        const base = CUSTOM_PRICES.portions[String(sp.portions)];
+        const s = CUSTOM_PRICES.sponge[sp.sponge];
+        const f1 = CUSTOM_PRICES.filling1[sp.filling1];
+        const f2 = CUSTOM_PRICES.filling2[sp.filling2];
+        const fr = CUSTOM_PRICES.frosting[sp.frosting];
+        const dc = CUSTOM_PRICES.deco[sp.deco];
+        if (base == null || s == null || f1 == null || f2 == null || fr == null || dc == null) {
+          return json({ error: "Torta personalizada inválida" }, 400);
+        }
+        const price = base + s + f1 + f2 + fr + dc;
+        sub += price * qty;
+        lines.push({
+          id: "custom",
+          name: `Torta Atelier (${sp.sponge})`,
+          size: String(sp.portions),
+          qty,
+          price,
+          detail: `${sp.filling1} + ${sp.filling2} · ${sp.frosting} · ${sp.deco}`,
+          note: String(it.note || "").trim().slice(0, 60)
+        });
+        continue;
+      }
       const p = cat.products.find(x => x.id === it.id);
       const price = p && Object.prototype.hasOwnProperty.call(p.sizes, String(it.size)) ? p.sizes[String(it.size)] : 0;
-      const qty = Math.floor(Number(it.qty));
-      if (!price || !(qty >= 1 && qty <= 10)) return json({ error: "Producto inválido" }, 400);
+      if (!price) return json({ error: "Producto inválido" }, 400);
       sub += price * qty;
       lines.push({ id: p.id, name: p.name, size: String(it.size), qty, price, note: String(it.note || "").trim().slice(0, 60) });
     }

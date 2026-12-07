@@ -1,223 +1,108 @@
 {
  "settings": {
-  "brand": "Goya's Bakery",
+  "brand": "Goya's · Sweets & Bakes",
   "whatsapp": "56900000000",
-  "heroImage": ""
+  "heroImage": "img/studio/oreo-manjar.jpg"
  },
  "products": [
   {
+   "id": "oreo-manjar",
+   "category": "tortas",
+   "name": "Oreo & Manjar",
+   "desc": "Bizcocho húmedo de cacao profundo relleno de manjar casero y crema cookies & cream, coronado con ganache brillante y galletas Oreo.",
+   "ingredients": ["Bizcocho cacao", "Manjar casero", "Crema Oreo", "Ganache oscuro"],
+   "sizes": { "12": 28000, "20": 42000 },
+   "image": "img/studio/oreo-manjar.jpg"
+  },
+  {
    "id": "selva-negra",
+   "category": "tortas",
    "name": "Selva Negra",
-   "desc": "Bizcocho de chocolate húmedo, cerezas, crema chantilly y virutas de chocolate.",
-   "layers": [
-    "#3B1E17",
-    "#FFF7F2",
-    "#B3173F",
-    "#FFF7F2",
-    "#3B1E17"
-   ],
-   "top": "#FFFFFF",
-   "drip": false,
-   "deco": "cherries,shave",
-   "tint": "#FFE1E5",
-   "sizes": {
-    "12": 25000,
-    "20": 38000
-   },
-   "image": "",
-   "media": ""
+   "desc": "Clásico bizcocho de chocolate con cerezas maceradas, crema chantilly fresca, virutas de cacao y delicada reja de chocolate artesanal.",
+   "ingredients": ["Cacao 70%", "Cerezas", "Chantilly fresca", "Chocolate artesanal"],
+   "sizes": { "12": 26000, "20": 39000 },
+   "image": "img/studio/selva-negra.jpg"
   },
   {
-   "id": "tres-leches",
-   "name": "Tres Leches",
-   "desc": "Bizcocho esponjoso bañado en tres leches, con crema chantilly y canela.",
-   "layers": [
-    "#FFF3D6",
-    "#F6DDA0",
-    "#FFF8E8",
-    "#F6DDA0"
-   ],
-   "top": "#FFFFFF",
-   "drip": false,
-   "deco": "cream",
-   "tint": "#FFF1D2",
-   "sizes": {
-    "12": 22000,
-    "20": 34000
-   },
-   "image": "",
-   "media": ""
+   "id": "red-velvet",
+   "category": "tortas",
+   "name": "Red Velvet",
+   "desc": "Esponjoso bizcocho aterciopelado de cacao suave con frosting sedoso de queso crema y trufas artesanales de terciopelo rojo.",
+   "ingredients": ["Bizcocho Red Velvet", "Frosting queso crema", "Cacao suave", "Trufas rojas"],
+   "sizes": { "12": 28000, "20": 42000 },
+   "image": "img/studio/red-velvet.jpg"
   },
   {
-   "id": "mil-hojas",
-   "name": "Mil Hojas Manjar",
-   "desc": "Láminas crujientes de masa hojaldrada con manjar casero y nueces.",
-   "layers": [
-    "#F2D6A0",
-    "#C98A3E",
-    "#F2D6A0",
-    "#C98A3E",
-    "#F2D6A0",
-    "#C98A3E"
-   ],
-   "top": "#F7E7C6",
-   "drip": false,
-   "deco": "dust",
-   "tint": "#FBEBD0",
-   "sizes": {
-    "12": 24000,
-    "20": 36000
-   },
-   "image": "",
-   "media": ""
+   "id": "vainilla-drip",
+   "category": "tortas",
+   "name": "Vainilla Drip Rosado",
+   "desc": "Bizcocho esponjoso de vainilla relleno con crema batida fresca, cubierto en crema suave con drip rosado y rosetones hechos a mano.",
+   "ingredients": ["Vainilla natural", "Crema batida", "Drip chocolate rosado", "Topper opcional"],
+   "sizes": { "12": 27000, "20": 40000 },
+   "image": "img/studio/pantera-rosa.jpg"
   },
   {
-   "id": "torta-negra-ron",
-   "name": "Torta Negra de Ron",
-   "desc": "Bizcocho navideño de frutas maceradas en ron, denso, húmedo y aromático.",
-   "layers": [
-    "#2E1A14",
-    "#4A2A22",
-    "#2E1A14",
-    "#4A2A22"
-   ],
-   "top": "#FFFFFF",
-   "drip": true,
-   "deco": "fruit",
-   "tint": "#EBDAD2",
-   "sizes": {
-    "12": 30000,
-    "20": 45000
-   },
-   "image": "",
-   "media": ""
+   "id": "chocolate-intenso",
+   "category": "tortas",
+   "name": "Doble Chocolate & Cerezas",
+   "desc": "Capas húmedas de bizcocho de cacao oscuro con buttercream de chocolate, drip de ganache y cerezas al marrasquino.",
+   "ingredients": ["Cacao intenso", "Crema chocolate", "Ganache semiamargo", "Cerezas"],
+   "sizes": { "12": 26000, "20": 39000 },
+   "image": "img/studio/chocolate-intenso.jpg"
   },
   {
-   "id": "quesillo",
-   "name": "Quesillo",
-   "desc": "El clásico flan venezolano de leche condensada con caramelo brillante.",
-   "layers": [
-    "#F6DE9C",
-    "#F3D27A",
-    "#F6DE9C"
-   ],
-   "top": "#8A4B1F",
-   "drip": true,
-   "deco": "caramel",
-   "tint": "#FFEBC2",
-   "sizes": {
-    "12": 18000,
-    "20": 28000
-   },
-   "image": "",
-   "media": ""
+   "id": "vainilla-frutilla",
+   "category": "tortas",
+   "name": "Vainilla & Frutillas",
+   "desc": "Bizcocho aireado de vainilla relleno con crema suave y frutillas frescas glaseadas, rodeado de merengue suizo en rosetones.",
+   "ingredients": ["Frutillas frescas", "Merengue suizo", "Vainilla", "Glaseado frutal"],
+   "sizes": { "12": 25000, "20": 38000 },
+   "image": "img/studio/frutilla-crema.jpg"
   },
   {
-   "id": "lucuma",
-   "name": "Torta de Lúcuma",
-   "desc": "Bizcocho suave con mousse de lúcuma y cobertura dorada con nueces.",
-   "layers": [
-    "#F7CB45",
-    "#FFF0BD",
-    "#F7CB45",
-    "#FFF0BD"
-   ],
-   "top": "#F2B632",
-   "drip": true,
-   "deco": "nuts",
-   "tint": "#FFF0BF",
-   "sizes": {
-    "12": 26000,
-    "20": 39000
-   },
-   "image": "",
-   "media": ""
+   "id": "pie-limon",
+   "category": "pies",
+   "name": "Pie de Limón",
+   "desc": "Masa sablée dorada y crujiente rellena con crema cítrica de limón natural y coronada con picos de merengue suizo sopleteado.",
+   "ingredients": ["Limón natural", "Masa sablée", "Merengue sopleteado", "Zeste de lima"],
+   "sizes": { "10": 18000, "16": 26000 },
+   "image": "img/studio/pie-limon.jpg"
   },
   {
-   "id": "chocolate-humeda",
-   "name": "Chocolate Húmeda",
-   "desc": "Bizcocho intenso de cacao con ganache de chocolate semiamargo.",
-   "layers": [
-    "#3A1E16",
-    "#6B3B2A",
-    "#3A1E16",
-    "#6B3B2A"
-   ],
-   "top": "#2C140E",
-   "drip": true,
-   "deco": "shave",
-   "tint": "#F2DDD3",
-   "sizes": {
-    "12": 21000,
-    "20": 33000
-   },
-   "image": "",
-   "media": ""
+   "id": "pie-maracuya",
+   "category": "pies",
+   "name": "Pie de Maracuyá",
+   "desc": "Equilibrio perfecto entre acidez tropical y dulzor: crema de pulpa real de maracuyá con semillas crocantes y merengue tostado.",
+   "ingredients": ["Pulpa de maracuyá", "Masa crujiente", "Merengue tostado", "Leche condensada"],
+   "sizes": { "10": 19500, "16": 28000 },
+   "image": "img/studio/pie-maracuya.jpg"
   },
   {
-   "id": "panqueque-naranja",
-   "name": "Panqueque Naranja",
-   "desc": "Capas finas de panqueque con manjar y glaseado de naranja.",
-   "layers": [
-    "#F0A33E",
-    "#E6C189",
-    "#F0A33E",
-    "#E6C189",
-    "#F0A33E",
-    "#E6C189"
-   ],
-   "top": "#F59B2E",
-   "drip": true,
-   "deco": "orange",
-   "tint": "#FFE3C8",
-   "sizes": {
-    "12": 23000,
-    "20": 35000
-   },
-   "image": "",
-   "media": ""
+   "id": "tartaleta-frutas",
+   "category": "pies",
+   "name": "Tartaleta de Frutas",
+   "desc": "Base crocante de tarta con suave crema pastelera artesanal cubierta de duraznos, frutillas frescas y arándanos brillantes.",
+   "ingredients": ["Crema pastelera", "Duraznos", "Frutillas", "Arándanos frescos"],
+   "sizes": { "10": 19500, "16": 28000 },
+   "image": "img/studio/tartaleta-frutas.jpg"
   },
   {
-   "id": "zanahoria",
-   "name": "Torta de Zanahoria",
-   "desc": "Bizcocho especiado con nueces y frosting de queso crema.",
-   "layers": [
-    "#D9822B",
-    "#FFF3E0",
-    "#D9822B",
-    "#FFF3E0"
-   ],
-   "top": "#FFF8EC",
-   "drip": false,
-   "deco": "carrot,nuts",
-   "tint": "#FFE8D0",
-   "sizes": {
-    "12": 22000,
-    "20": 34000
-   },
-   "image": "",
-   "media": ""
+   "id": "pina-volteada",
+   "category": "pies",
+   "name": "Torta de Piña Volteada",
+   "desc": "Bizcocho mantecoso caramelizado al horno con rodajas de piña dorada, caramelo tostado y guindas al centro.",
+   "ingredients": ["Piña caramelizada", "Caramelo tostado", "Bizcocho mantequilla", "Guindas"],
+   "sizes": { "10": 20000, "16": 29000 },
+   "image": "img/studio/pina-volteada.jpg"
   },
   {
-   "id": "pina-crema",
-   "name": "Piña Crema",
-   "desc": "Bizcocho vainilla, crema pastelera y trozos de piña.",
-   "layers": [
-    "#FFF4CC",
-    "#F5D84A",
-    "#FFFFFF",
-    "#F5D84A"
-   ],
-   "top": "#FFFDF2",
-   "drip": false,
-   "deco": "pineapple",
-   "tint": "#FFF6CF",
-   "sizes": {
-    "12": 22000,
-    "20": 34000
-   },
-   "image": "",
-   "media": ""
+   "id": "torta-tematica",
+   "category": "tematicas",
+   "name": "Torta Temática Personalizada",
+   "desc": "Diseño 100% personalizado para cumpleaños y celebraciones especiales, con detalles en fondant, toppers y sabor a elección.",
+   "ingredients": ["Diseño a pedido", "Buttercream / Crema", "Detalles en fondant", "Topper incluido"],
+   "sizes": { "15": 36000, "25": 52000 },
+   "image": "img/studio/torta-marina.jpg"
   }
  ]
 }

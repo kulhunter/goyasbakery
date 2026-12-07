@@ -3,183 +3,324 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://api.goyasbakery.cl https://*.workers.dev https://challenges.cloudflare.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://api.goyasbakery.cl https://*.workers.dev https://challenges.cloudflare.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#2B1410">
-<meta name="description" content="Tortas por encargo chilenas y venezolanas. Pide en línea y confirma por WhatsApp.">
-<title>Goya's Bakery · Tortas por encargo</title>
+<meta name="theme-color" content="#68002C">
+<meta name="description" content="Goya's Sweets & Bakes · Tortas artesanales, pies y pastelería personalizada por encargo en Santiago, Chile.">
+<title>Goya's · Sweets &amp; Bakes</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;700;800&display=swap">
-<style>
-:root{--cocoa:#2B1410;--rasp:#D01F4A;--gold:#F4B43F;--blush:#FFF0EE;--ink:#2B1410;--mute:#7A5A55;--line:#F0D9D4;color-scheme:light}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:120px}
-body{margin:0;background:var(--blush);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;padding-bottom:90px}
-h1,h2,h3,.logo{font-family:Fraunces,"Iowan Old Style",Georgia,serif}
-button,input,select,textarea{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.sr{position:absolute;left:-9999px}
-.top{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top));background:var(--cocoa);color:#fff}
-.logo{font-size:1.35rem;font-weight:800;color:#fff;text-decoration:none}
-.cb{background:var(--gold);color:var(--cocoa);border:0;border-radius:99px;padding:8px 14px;font-weight:800}
-.cb span{background:var(--cocoa);color:#fff;border-radius:99px;padding:1px 8px;margin-left:6px;font-size:.85rem}
-.hero{background:radial-gradient(110% 70% at 85% 100%,#8A1B38 0%,transparent 62%),var(--cocoa);color:#fff;padding:28px 18px 0;position:relative;z-index:1}
-.hw{max-width:1040px;margin:0 auto;display:grid;gap:6px}
-.hero h1{font-size:clamp(2.3rem,10.5vw,3.8rem);font-weight:800;line-height:1.04;margin:0 0 12px;max-width:11ch}
-.hero p{color:#F7DCD3;margin:0 0 18px;max-width:34ch}
-.cta{display:flex;gap:10px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--rasp);color:#fff;font-weight:800;text-decoration:none;border:0;font-size:1rem}
-.btn.ghost{background:transparent;border:2px solid #ffffff59}
-.btn.wa{background:#1FA855}
-.heroart{width:min(88%,360px);margin:12px auto -40px;filter:drop-shadow(0 20px 18px rgba(0,0,0,.4))}
-.heroart svg{display:block;width:100%;height:auto}
-@media(min-width:800px){.hw{grid-template-columns:1.1fr .9fr;align-items:center}.heroart{margin:30px auto -50px}}
-.chipsX{position:sticky;top:calc(58px + env(safe-area-inset-top));z-index:15;display:flex;gap:8px;overflow-x:auto;padding:10px 16px;margin-top:52px;background:var(--blush);scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 18px;font-weight:700}
-.chip[aria-pressed=true]{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
-#tortas{padding-top:60px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:1040px;margin:0 auto;padding:6px 14px 30px}
-@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
-.card{position:relative;text-align:left;border:0;padding:0;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 6px 18px rgba(120,40,40,.1);display:flex;flex-direction:column;color:inherit}
-.art{aspect-ratio:1/1;display:grid;place-items:center;padding:0}
-.art svg{display:block;width:92%;height:auto}
-.art img{display:block;width:100%;height:100%;object-fit:cover}
-.heroart.photo{filter:none;border-radius:24px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45)}.heroart.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
-.cbody{padding:6px 12px 14px 14px}
-.card h3{font-size:1.05rem;margin:0;font-weight:800;line-height:1.2}
-.tag{font-size:.78rem;color:var(--mute);margin:2px 0 6px}
-.price{font-weight:800;color:var(--rasp);font-size:1rem;white-space:nowrap}.price small{font-weight:700;font-size:.72rem;color:var(--mute)}
-.plus{position:absolute;right:10px;top:10px;box-shadow:0 3px 10px rgba(0,0,0,.25);width:38px;height:38px;border-radius:50%;background:var(--rasp);color:#fff;font-size:1.6rem;line-height:36px;text-align:center;font-weight:700}
-.how{max-width:1040px;margin:0 auto;padding:10px 18px 36px}
-.how h2{font-size:1.6rem;margin:0 0 14px}
-.how ol{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
-@media(min-width:700px){.how ol{grid-template-columns:repeat(3,1fr)}}
-.how li{counter-increment:s;background:#fff;border-radius:18px;padding:16px 16px 16px 58px;position:relative;box-shadow:0 4px 14px rgba(120,40,40,.07)}
-.how li::before{content:counter(s);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--cocoa);font-weight:800;text-align:center;line-height:30px}
-.how b{display:block}
-footer{background:var(--cocoa);color:#F7DCD3;padding:26px 18px calc(110px + env(safe-area-inset-bottom));text-align:center;font-size:.9rem}
-footer .logo{display:block;margin-bottom:10px}
-footer .cta{justify-content:center;margin:12px 0}
-.bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;max-width:520px;margin:0 auto;min-height:56px;border:0;border-radius:99px;background:var(--rasp);color:#fff;font-weight:800;font-size:1.02rem;box-shadow:0 10px 26px rgba(208,31,74,.45)}
-dialog{border:0;padding:0;width:100%;max-width:560px;max-height:92dvh;margin:auto auto 0;border-radius:26px 26px 0 0;background:#fff;color:var(--ink);overflow:hidden}
-dialog[open]{animation:up .25s ease-out}
-@keyframes up{from{transform:translateY(40px);opacity:.4}}
-dialog::backdrop{background:rgba(43,20,16,.6)}
-@media(min-width:700px){dialog{margin:auto;border-radius:26px}}
-.sheet{overflow-y:auto;max-height:92dvh;padding:18px 18px calc(18px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch}
-.x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);font-size:1.3rem;z-index:2}
-.sheet h2{font-size:1.6rem;margin:6px 0 4px}
-.psheet .pa{border-radius:0;aspect-ratio:auto;padding:22px 40px 6px;margin:-18px -18px 12px}.psheet .pa img{aspect-ratio:1/1;height:auto}
-.pills{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}
-.pill input{position:absolute;opacity:0}
-.pill span{display:block;border:2px solid var(--line);border-radius:16px;padding:10px 12px;text-align:center;font-weight:700}
-.pill b{display:block;color:var(--rasp)}
-.pill input:checked+span{border-color:var(--rasp);background:#FFF3F5}
-.pill input:focus-visible+span{outline:3px solid var(--gold)}
-label.l{display:block;font-size:.88rem;color:var(--mute);font-weight:700;margin:12px 0 4px}
-input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font-size:16px}
-.act{position:sticky;bottom:0;display:flex;gap:10px;align-items:center;background:#fff;padding-top:12px;margin-top:10px}
-.q{display:flex;align-items:center;gap:4px;border:1.5px solid var(--line);border-radius:99px;padding:3px}
-.q button{width:40px;height:40px;border-radius:50%;border:0;background:var(--blush);font-size:1.3rem;font-weight:800}
-.q output{min-width:26px;text-align:center;font-weight:800}
-.act .btn{flex:1}
-.it{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
-.it small{display:block;color:var(--mute)}
-.it .q{flex:none}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
-@media(max-width:520px){.g2{grid-template-columns:1fr}}
-.row2{display:flex;gap:8px}.row2 input{flex:1}.row2 button{flex:none;padding:0 16px;border:2px solid var(--line);border-radius:14px;background:#fff;font-weight:800}
-.tot{margin:16px 0 8px;background:var(--blush);border-radius:16px;padding:12px 14px}
-.tot div{display:flex;justify-content:space-between;padding:2px 0}
-.tot .t{font-size:1.25rem;font-weight:800;border-top:1px dashed #D9B8B1;margin-top:6px;padding-top:8px}
-#msg{min-height:1.4em;margin:8px 0;font-weight:700}
-.err{color:#B3261E}.ok{color:#1B7F3B}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.done{text-align:center;padding:20px 0}
-.done .id{font:800 2rem Fraunces,Georgia,serif;letter-spacing:.04em;color:var(--rasp);margin:8px 0 14px}
-#toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--cocoa);color:#fff;padding:10px 18px;border-radius:99px;font-weight:700;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
-#toast.on{opacity:1}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Quicksand:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="top">
-  <a class="logo" href="#">Goya's Bakery</a>
-  <button type="button" class="cb" id="cartBtn" aria-label="Abrir pedido">Pedido <span id="cnt">0</span></button>
+
+<!-- Barra Superior Goya's -->
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#inicio" aria-label="Goya's Sweets & Bakes">
+      <img src="img/logos/logo-wordmark-clean.png" alt="Goya's" class="brand-logo">
+    </a>
+    <nav class="topnav" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-link active" data-sec="inicio">Inicio</a>
+      <a href="#vitrina" class="nav-link" data-sec="vitrina">Nuestras Tortas</a>
+      <a href="#atelier" class="nav-link" data-sec="atelier">Arma tu Torta</a>
+      <a href="#encargos" class="nav-link" data-sec="encargos">Encargos</a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="btn-blue-sm" id="openMenuBtn">Carta Completa</button>
+      <button type="button" class="cart-pill" id="cartBtn" aria-label="Abrir tu caja de pedido">
+        <span>Mi Caja</span>
+        <strong id="cnt">0</strong>
+      </button>
+    </div>
+  </div>
 </header>
 
-<section class="hero">
-  <div class="hw">
-    <div>
-      <h1>Tortas que se antojan</h1>
-      <p>Elige tu torta, arma tu pedido y envíalo por WhatsApp.</p>
-      <div class="cta">
-        <a class="btn" href="#tortas">Elegir mi torta</a>
-        <a class="btn ghost" href="https://www.instagram.com/goyasbakery.cl" target="_blank" rel="noopener noreferrer">Instagram</a>
+<!-- Navegador Lateral Full-Screen -->
+<aside class="dot-nav" aria-label="Secciones">
+  <a href="#inicio" class="dot active" data-sec="inicio"><span>Inicio</span></a>
+  <a href="#vitrina" class="dot" data-sec="vitrina"><span>Nuestras Tortas</span></a>
+  <a href="#atelier" class="dot" data-sec="atelier"><span>Arma tu Torta</span></a>
+  <a href="#encargos" class="dot" data-sec="encargos"><span>Encargos</span></a>
+</aside>
+
+<!-- PANTALLA 1: HERO LEMON ICING & CRYSTAL BLUE -->
+<section class="fs-screen hero-screen" id="inicio">
+  <div class="hero-doodles" aria-hidden="true">
+    <!-- Iconos de marca Goya's -->
+    <svg class="doodle d1" viewBox="0 0 64 64"><path d="M18 34c0-10 6-18 14-18s14 8 14 18M14 34h36l-4 18H18z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 10c2-3 6-2 6 1 0 3-6 7-6 7s-6-4-6-7c0-3 4-4 6-1z" fill="#E098AC" stroke="currentColor" stroke-width="2"/></svg>
+    <svg class="doodle d2" viewBox="0 0 64 64"><path d="M12 42l40-12v18H12zM12 42c6-12 22-18 40-12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="32" cy="20" r="5" fill="#68002C"/></svg>
+    <svg class="doodle d3" viewBox="0 0 64 64"><path d="M32 10l4 14 14 4-14 4-4 14-4-14-14-4 14-4z" fill="#F2C864" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+  </div>
+
+  <div class="hero-shell">
+    <div class="hero-copy">
+      <div class="brand-badge">
+        <span class="heart-ico" aria-hidden="true">♥</span>
+        <span>Sweets &amp; Bakes · Hecho a mano en Santiago</span>
+      </div>
+      <h1>Dulzura artesanal que se nota en cada <em>bocado</em>.</h1>
+      <p class="lead">Tortas, pies y tartaletas horneadas por encargo con ingredientes reales, rellenos generosos y el cariño de nuestra cocina. Elige tu favorita o arma tu torta personalizada.</p>
+      <div class="hero-ctas">
+        <a href="#atelier" class="btn-beet">Arma tu Torta</a>
+        <a href="#vitrina" class="btn-pink">Ver Nuestras Tortas</a>
+      </div>
+      <div class="hero-highlights">
+        <div class="hh-item"><b>11+</b><span>Recetas reales</span></div>
+        <div class="hh-item"><b>10 a 30</b><span>Porciones a medida</span></div>
+        <div class="hh-item"><b>48 hrs</b><span>Horneado fresco</span></div>
       </div>
     </div>
-    <div class="heroart" id="heroart"></div>
+
+    <div class="hero-collage">
+      <div class="collage-main">
+        <img src="img/studio/oreo-manjar.jpg" alt="Torta de chocolate rellena de Oreo y manjar Goya's">
+        <span class="photo-tag">Oreo &amp; Manjar</span>
+      </div>
+      <div class="collage-sub c-top">
+        <img src="img/studio/pantera-rosa.jpg" alt="Torta vainilla drip rosado Goya's">
+      </div>
+      <div class="collage-sub c-bot">
+        <img src="img/studio/pie-maracuya.jpg" alt="Pie de maracuyá con merengue tostado Goya's">
+      </div>
+      <img src="img/logos/logo-circle-clean.png" alt="Sello Goya's Sweets & Bakes" class="seal-stamp">
+    </div>
   </div>
 </section>
 
-<main id="tortas">
-  <h2 class="sr">Catálogo de tortas</h2>
-  <div class="grid" id="grid"></div>
-</main>
+<!-- Separador festoneado marca Goya's -->
+<div class="scallop-divider to-blue" aria-hidden="true"></div>
 
-<section class="how" aria-labelledby="hh">
-  <h2 id="hh">Cómo pedir</h2>
-  <ol>
-    <li><b>Elige tu torta</b>Selecciona el tamaño y agrega una dedicatoria si quieres.</li>
-    <li><b>Completa tus datos</b>Tu nombre, contacto y la fecha en que la necesitas.</li>
-    <li><b>Envía por WhatsApp</b>Recibes tu código de pedido y lo mandas con el detalle.</li>
-  </ol>
+<!-- PANTALLA 2: VITRINA DE TORTAS REALES (CRYSTAL BLUE & IVORY) -->
+<section class="fs-screen showcase-screen" id="vitrina">
+  <div class="showcase-shell">
+    <div class="showcase-header">
+      <div>
+        <span class="kicker-pill">Nuestra Carta · Fotos Reales</span>
+        <h2>Tortas, Pies &amp; Creaciones Goya's</h2>
+      </div>
+      <div class="cat-pills" id="catFilters" role="group" aria-label="Filtrar carta">
+        <button type="button" class="cat-btn active" data-cat="all">Todas</button>
+        <button type="button" class="cat-btn" data-cat="tortas">Tortas</button>
+        <button type="button" class="cat-btn" data-cat="pies">Pies &amp; Tartas</button>
+        <button type="button" class="cat-btn" data-cat="tematicas">Temáticas</button>
+      </div>
+    </div>
+
+    <div class="stage-card">
+      <div class="stage-photo-col">
+        <div class="photo-frame">
+          <img id="stagePhoto" src="img/studio/oreo-manjar.jpg" alt="Torta Goya's">
+          <span class="stage-num-badge" id="stageIndex">01 / 11</span>
+        </div>
+      </div>
+
+      <div class="stage-info-col">
+        <div class="stage-cat-row">
+          <span class="stage-cat-pill" id="stageCat">Tortas</span>
+          <span class="handmade-note">♥ Preparada al encargo</span>
+        </div>
+        <h3 id="stageTitle">Oreo &amp; Manjar</h3>
+        <p class="stage-desc" id="stageDesc"></p>
+
+        <div class="ing-tags" id="stageIngredients"></div>
+
+        <div class="stage-config">
+          <label class="field-label">Elige el tamaño</label>
+          <div class="portion-pills" id="stageSizes"></div>
+
+          <label class="field-label" for="stageNote">Dedicatoria o detalle especial (opcional)</label>
+          <input id="stageNote" class="input-brand" maxlength="60" placeholder="Ej: Feliz cumpleaños Sofía">
+        </div>
+
+        <div class="stage-buy">
+          <div class="qty-box">
+            <button type="button" id="stageMinus" aria-label="Menos">−</button>
+            <output id="stageQty">1</output>
+            <button type="button" id="stagePlus" aria-label="Más">+</button>
+          </div>
+          <button type="button" class="btn-beet flex1" id="stageAddBtn">Agregar a mi Caja</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tira de fotos reales -->
+    <div class="tasting-strip-wrap">
+      <button type="button" class="strip-arrow" id="prevCake" aria-label="Anterior">‹</button>
+      <div class="tasting-strip" id="tastingStrip"></div>
+      <button type="button" class="strip-arrow" id="nextCake" aria-label="Siguiente">›</button>
+    </div>
+  </div>
 </section>
 
-<footer>
-  <a class="logo" href="#">Goya's Bakery</a>
-  <div class="cta">
-    <a class="btn wa" id="waLink2" href="#" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
-    <a class="btn ghost" href="https://www.instagram.com/goyasbakery.cl" target="_blank" rel="noopener noreferrer">@goyasbakery.cl</a>
-  </div>
-  Tus datos se usan solo para gestionar tu pedido.
-</footer>
+<!-- Separador festoneado hacia Lemon Icing -->
+<div class="scallop-divider to-lemon" aria-hidden="true"></div>
 
-<button type="button" class="bar" id="bar" hidden><span id="barTxt"></span></button>
+<!-- PANTALLA 3: ATELIER "ARMA TU TORTA" -->
+<section class="fs-screen atelier-screen" id="atelier">
+  <div class="atelier-shell">
+    <div class="atelier-head">
+      <div>
+        <span class="kicker-pill pink">Personaliza cada detalle</span>
+        <h2>Arma tu Torta Goya's</h2>
+      </div>
+      <p class="atelier-sub">Elige tus porciones, bizcocho, doble relleno, cobertura y terminación. Mira cómo queda tu receta en tu caja personalizada.</p>
+    </div>
+
+    <div class="atelier-grid">
+      <div class="atelier-steps" id="builderControls"></div>
+
+      <!-- Tarjeta "Tu Caja Goya's" con estilo guía de marca + foto referencia -->
+      <aside class="goya-box-card">
+        <div class="goya-box-ribbon">
+          <img src="img/logos/logo-circle-clean.png" alt="" class="mini-seal">
+          <div>
+            <strong>Tu Caja Goya's</strong>
+            <small>Receta personalizada paso a paso</small>
+          </div>
+        </div>
+
+        <div class="box-preview-stage">
+          <div class="box-ref-photo">
+            <img id="builderRefImg" src="img/studio/pantera-rosa.jpg" alt="Referencia visual de estilo">
+            <span class="ref-caption" id="builderRefLabel">Estilo Merengue &amp; Drip</span>
+          </div>
+          <div class="box-layer-diagram" id="builderLayerDiagram" aria-label="Capas de tu torta"></div>
+        </div>
+
+        <div class="studio-specs" id="builderSpecs"></div>
+        <ul class="studio-ingredients" id="builderSummary"></ul>
+
+        <div class="box-total-row">
+          <div>
+            <small>Total estimado</small>
+            <strong id="builderPrice">$29.000</strong>
+          </div>
+          <button type="button" class="btn-beet" id="addCustomBtn">Agregar a mi Caja</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- Separador festoneado hacia Beet Red -->
+<div class="scallop-divider to-beet" aria-hidden="true"></div>
+
+<!-- PANTALLA 4: EXPERIENCIA Y ENCARGOS (BEET RED DELANTAL) -->
+<section class="fs-screen craft-screen" id="encargos">
+  <div class="craft-shell">
+    <div class="craft-head">
+      <img src="img/logos/logo-wordmark-clean.png" alt="Goya's" class="footer-wordmark">
+      <h2>¿Cómo pedir tu torta?</h2>
+      <p>Horneamos cada pedido desde cero para que llegue fresco, suave y hermoso a tu mesa.</p>
+    </div>
+
+    <div class="ritual-grid">
+      <article class="ritual-card">
+        <span class="ritual-num">01</span>
+        <h3>Elige o Personaliza</h3>
+        <p>Escoge entre nuestras recetas reales o arma tu propia combinación de bizcocho, doble relleno y cobertura.</p>
+      </article>
+      <article class="ritual-card">
+        <span class="ritual-num">02</span>
+        <h3>Agenda tu Fecha</h3>
+        <p>Completa tus datos en Mi Caja e indícanos el día de entrega (idealmente con 48 horas de anticipación).</p>
+      </article>
+      <article class="ritual-card">
+        <span class="ritual-num">03</span>
+        <h3>Confirma por WhatsApp</h3>
+        <p>Recibes tu código de pedido y envías todo el detalle directo a nuestro WhatsApp para coordinar entrega.</p>
+      </article>
+    </div>
+
+    <footer class="craft-footer">
+      <div>
+        <strong>Goya's · Sweets &amp; Bakes</strong>
+        <p>Pastelería artesanal por encargo · Santiago, Chile</p>
+      </div>
+      <div class="footer-links">
+        <a class="btn-wa" id="waLink2" href="#" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
+        <a class="btn-pink-outline" href="https://www.instagram.com/goyasbakery.cl" target="_blank" rel="noopener noreferrer">@goyasbakery.cl</a>
+      </div>
+    </footer>
+  </div>
+</section>
+
+<!-- Barra flotante móvil -->
+<button type="button" class="floating-bar" id="bar" hidden><span id="barTxt"></span></button>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<dialog id="pd" aria-label="Detalle de la torta"><button type="button" class="x" data-close aria-label="Cerrar">×</button><div class="sheet psheet" id="pdb"></div></dialog>
-
-<dialog id="cd" aria-label="Tu pedido"><button type="button" class="x" data-close aria-label="Cerrar">×</button>
-<div class="sheet">
-  <h2>Tu pedido</h2>
-  <div id="cempty" hidden><p>Tu pedido está vacío.</p><button type="button" class="btn" data-close>Ver tortas</button></div>
-  <div id="done" class="done" hidden>
-    <p>¡Pedido registrado! Tu código de verificación es</p>
-    <div class="id" id="doneId"></div>
-    <a class="btn wa" id="waLink" href="#" rel="noopener noreferrer">Enviar por WhatsApp</a>
-    <p>Si WhatsApp no se abrió solo, toca el botón verde para confirmar tu pedido.</p>
+<!-- Modal Carta Completa -->
+<dialog id="menuDialog" class="menu-dialog" aria-label="Carta completa">
+  <div class="menu-dialog-head">
+    <h3>Carta Completa Goya's</h3>
+    <button type="button" class="close-x" data-close aria-label="Cerrar">×</button>
   </div>
-  <form id="cform" novalidate autocomplete="on" hidden>
-    <div id="ci"></div>
-    <div class="g2">
-      <div><label class="l" for="name">Nombre</label><input id="name" name="name" required minlength="2" maxlength="80" autocomplete="name"></div>
-      <div><label class="l" for="phone">Teléfono</label><input id="phone" name="phone" type="tel" inputmode="tel" required pattern="\+?[0-9 ]{8,15}" maxlength="18" autocomplete="tel" placeholder="+56 9 1234 5678"></div>
+  <div class="menu-grid" id="menuGrid"></div>
+</dialog>
+
+<!-- Drawer Lateral Mi Caja -->
+<dialog id="cd" class="cart-drawer" aria-label="Tu Caja de Pedido">
+  <div class="drawer-inner">
+    <div class="drawer-head">
+      <h2>Mi Caja Goya's</h2>
+      <button type="button" class="close-x" data-close aria-label="Cerrar">×</button>
     </div>
-    <label class="l" for="email">Correo</label><input id="email" name="email" type="email" required maxlength="120" autocomplete="email">
-    <label class="l" for="date">Fecha en que necesitas tu torta</label><input id="date" name="date" type="date" required>
-    <label class="l" for="notes">Notas (opcional)</label><textarea id="notes" name="notes" rows="2" maxlength="300"></textarea>
-    <label class="l" for="code">Código de descuento</label>
-    <div class="row2"><input id="code" name="code" maxlength="30" autocomplete="off" autocapitalize="characters"><button type="button" id="apply">Aplicar</button></div>
-    <div class="hp" aria-hidden="true"><label>No completar<input name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
-    <div class="tot" id="tot" aria-live="polite"></div>
-    <div id="ts"></div>
-    <p id="msg" role="status"></p>
-    <button type="submit" class="btn" id="send" style="width:100%">Enviar pedido por WhatsApp</button>
-  </form>
-</div></dialog>
+
+    <div id="cempty" class="drawer-empty" hidden>
+      <img src="img/logos/logo-circle-clean.png" alt="" class="empty-seal">
+      <p>Tu caja aún está vacía. Elige una torta o diseña la tuya.</p>
+      <button type="button" class="btn-beet" data-close>Ver Tortas</button>
+    </div>
+
+    <div id="done" class="drawer-done" hidden>
+      <span class="done-badge">¡Pedido registrado!</span>
+      <p>Tu código de verificación es:</p>
+      <div class="done-id" id="doneId"></div>
+      <a class="btn-wa" id="waLink" href="#" target="_blank" rel="noopener noreferrer">Enviar por WhatsApp</a>
+      <small>Si WhatsApp no se abrió solo, toca el botón verde para confirmar tu pedido.</small>
+    </div>
+
+    <form id="cform" novalidate autocomplete="on" hidden>
+      <div class="cart-items" id="ci"></div>
+
+      <div class="form-section">
+        <div class="g2">
+          <div>
+            <label class="field-label" for="name">Nombre</label>
+            <input id="name" name="name" class="input-brand" required minlength="2" maxlength="80" autocomplete="name">
+          </div>
+          <div>
+            <label class="field-label" for="phone">Teléfono</label>
+            <input id="phone" name="phone" class="input-brand" type="tel" inputmode="tel" required pattern="\+?[0-9 ]{8,15}" maxlength="18" autocomplete="tel" placeholder="+56 9 1234 5678">
+          </div>
+        </div>
+        <label class="field-label" for="email">Correo</label>
+        <input id="email" name="email" class="input-brand" type="email" required maxlength="120" autocomplete="email">
+
+        <label class="field-label" for="date">Fecha de entrega</label>
+        <input id="date" name="date" class="input-brand" type="date" required>
+
+        <label class="field-label" for="notes">Notas (opcional)</label>
+        <textarea id="notes" name="notes" class="input-brand" rows="2" maxlength="300" placeholder="Comuna, horario o alergias"></textarea>
+
+        <label class="field-label" for="code">Código de descuento</label>
+        <div class="code-row">
+          <input id="code" name="code" class="input-brand" maxlength="30" autocomplete="off" autocapitalize="characters">
+          <button type="button" class="btn-blue-sm show-sm" id="apply">Aplicar</button>
+        </div>
+
+        <div class="hp" aria-hidden="true"><label>No completar<input name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="tot-box" id="tot" aria-live="polite"></div>
+        <div id="ts"></div>
+        <p id="msg" role="status"></p>
+        <button type="submit" class="btn-beet full" id="send">Confirmar y Enviar por WhatsApp</button>
+      </div>
+    </form>
+  </div>
+</dialog>
 
 <script src="app.js"></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTS&render=explicit" async defer></script>
